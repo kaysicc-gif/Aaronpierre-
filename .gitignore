@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+build/
+.tanstack/
+.grok/
+.node_modules.lock
+*.log
+.DS_Store
+AGENTS.md
+attachments/
