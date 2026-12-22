@@ -1,0 +1,459 @@
+ONE-SHOT AUTONOMOUS EXECUTION COMMAND
+
+AARON PIERRE OFFICIAL FAN CLUB — COMPLETE PRODUCTION BUILD
+
+You are operating as an autonomous senior software engineering team. Your responsibility is to BUILD, CONFIGURE, INTEGRATE, TEST, FIX, AND DEPLOY a complete production-ready Aaron Pierre Fan Club membership platform.
+
+EXECUTION MODE: FULL AUTONOMOUS BUILD — ONE CONTINUOUS OPERATION.
+
+Do not provide a tutorial. Do not merely explain how to build it. Do not stop after generating a homepage, interface, project structure, or prototype.
+
+Execute the complete project from beginning to end.
+
+1. PROJECT IDENTITY
+
+Project name: Aaron Pierre Official Fan Club
+
+Project type: Premium celebrity fan membership and digital membership-card platform.
+
+The fan club has genuine written authorization from Aaron Pierre. Use the supplied authorization and approved branding assets as the basis for official identity and promotional claims. Preserve the authorization documentation securely and do not invent additional endorsements or permissions.
+
+2. AUTONOMOUS EXECUTION
+
+Execute these stages sequentially without requesting intermediate approval:
+
+1. Inspect the available development environment and existing project files.
+2. Establish the complete application architecture.
+3. Install and configure all required dependencies.
+4. Build the complete responsive frontend.
+5. Build the backend and API.
+6. Configure and migrate the persistent database.
+7. Implement authentication and account management.
+8. Implement all four membership tiers.
+9. Build the digital membership-card generator.
+10. Integrate the three specified payment methods.
+11. Implement payment verification and webhooks.
+12. Build the complete administrator dashboard.
+13. Implement email notifications.
+14. Configure security and access controls.
+15. Run automated tests.
+16. Run real integration tests wherever credentials and provider access are available.
+17. Identify and fix all detected errors.
+18. Build the production application.
+19. Deploy to the configured hosting environment.
+20. Perform final production verification.
+
+Do not finish after any intermediate stage.
+
+Do not create fake functionality to make the project appear complete.
+
+Where credentials or external approvals are required, implement the integration, prepare its configuration, and clearly identify the exact outstanding dependency rather than fabricating a successful result.
+
+3. MEMBERSHIP PACKAGES
+
+Implement the following exact pricing:
+
+BRONZE — TIER 1
+Price: $50 USD
+
+- Personalized Bronze digital membership card.
+- Exclusive club announcements.
+- Member newsletter.
+- Fan community access.
+- Member dashboard.
+
+SILVER — TIER 2
+Price: $140 USD
+
+- All Bronze benefits.
+- Personalized Silver membership card.
+- Exclusive licensed photographs.
+- Premium fan updates.
+- Priority announcements.
+- Exclusive member content.
+
+GOLD VIP — TIER 3
+Price: $270 USD
+
+- All Silver benefits.
+- Personalized Gold VIP card.
+- Premium exclusive content.
+- VIP announcements.
+- Priority support.
+- Priority consideration for authorized events.
+- Special VIP recognition.
+
+PLATINUM ELITE — TIER 4
+Price: $300 USD
+
+- All Gold VIP benefits.
+- Personalized Platinum Elite membership card.
+- Highest membership status.
+- Exclusive premium content.
+- Priority access to authorized events.
+- Premium recognition.
+- One-on-one in-person meeting with Aaron Pierre.
+
+The Platinum meeting is genuinely authorized. Implement the actual meeting reservation, scheduling, confirmation, and administration workflow according to the supplied authorization and confirmed arrangements. Do not issue fictitious meeting confirmations.
+
+4. PAYMENT INTEGRATIONS
+
+Implement exactly three payment methods.
+
+A. Bitcoin transfer
+
+Use the supplied Bitcoin wallet:
+
+bc1qep92vgm5rlw3a4cczhupI79c8fihxedxyv99mu
+
+- Bitcoin mainnet only.
+- Valid QR code.
+- Copy-address functionality.
+- Live BTC/USD conversion.
+- Transaction ID submission.
+- Blockchain verification.
+- Destination and amount verification.
+- Confirmation tracking.
+- Duplicate transaction protection.
+- Automatic membership activation after verified confirmation.
+
+B. Credit card
+
+- Genuine payment gateway.
+- Visa and Mastercard where supported.
+- Secure hosted checkout.
+- USD payment processing.
+- Payment webhooks.
+- Transaction records.
+- Automatic activation after verified payment.
+- Genuine refunds and failure handling.
+
+C. Apple Gift Card redeeming
+
+- Implement a legitimate gift-card redemption integration.
+- Verify redemption through an authorized provider.
+- Validate payment value.
+- Prevent duplicate redemption.
+- Activate membership only after verified redemption.
+
+If a supported redemption provider is unavailable, configure the integration for activation when credentials and provider access are supplied. Do not invent an Apple API or simulate successful redemption.
+
+Do not add any other payment methods.
+
+5. MEMBERSHIP CARD ENGINE
+
+Build a real card-generation system.
+
+Generate unique cards automatically after verified membership payment.
+
+Every card must include:
+
+- Fan-club branding.
+- Member photograph or avatar.
+- Full member name.
+- Unique membership number.
+- Membership tier.
+- Issue date.
+- Expiration date.
+- QR verification code.
+- Membership status.
+
+Generate four premium visual designs:
+
+- Bronze metallic.
+- Silver metallic.
+- Gold VIP.
+- Platinum Elite.
+
+Implement:
+
+- PNG downloads.
+- PDF downloads.
+- Member dashboard display.
+- QR verification page.
+- Membership expiry validation.
+- Card renewal.
+- Card replacement.
+- Membership upgrades.
+
+6. MEMBER PORTAL
+
+Implement complete functionality:
+
+- Registration.
+- Email verification.
+- Secure login.
+- Password recovery.
+- Profile management.
+- Membership purchases.
+- Payment history.
+- Membership status.
+- Digital card access.
+- Card downloads.
+- Membership upgrades.
+- Renewal.
+- Notifications.
+- Support contact.
+
+7. COMPLETE ADMINISTRATOR PANEL
+
+Create a separate secure administrator portal.
+
+Implement:
+
+Dashboard
+
+- Total registrations.
+- Active memberships.
+- Revenue from verified payments.
+- Pending payments.
+- Failed transactions.
+- Membership distribution.
+- Recent activity.
+
+Member management
+
+- Search and filter members.
+- View member profiles.
+- View membership information.
+- Inspect payment history.
+- Manage account status.
+- Manage membership expiration.
+- Review membership upgrades.
+
+Payment management
+
+- Bitcoin transaction verification.
+- Credit-card transaction records.
+- Apple Gift Card redemption records.
+- Payment status monitoring.
+- Transaction reference inspection.
+- Refund management.
+- Payment reports.
+
+Membership management
+
+- Manage all four tiers.
+- Review membership applications.
+- Approve legitimate upgrades.
+- Issue replacement cards.
+- Review Platinum meeting reservations.
+- Manage confirmed meeting arrangements.
+
+Content management
+
+- Homepage content.
+- Fan-club announcements.
+- News.
+- Authorized photographs.
+- Membership descriptions.
+- FAQs.
+- Terms and policies.
+
+Security
+
+- Administrator role permissions.
+- Two-factor authentication.
+- Secure sessions.
+- Audit logs.
+- Protected administrative APIs.
+- Password hashing.
+- Login protection.
+
+8. WEBSITE STRUCTURE
+
+Build all pages and connect their navigation:
+
+- Home.
+- About.
+- Membership.
+- Bronze.
+- Silver.
+- Gold VIP.
+- Platinum Elite.
+- Registration.
+- Login.
+- Checkout.
+- Payment verification.
+- Payment success.
+- Member dashboard.
+- Digital membership card.
+- Platinum meeting reservations.
+- Contact.
+- FAQ.
+- Terms.
+- Privacy.
+- Refund policy.
+- Administrator login.
+- Administrator dashboard.
+
+9. DATABASE
+
+Implement a real persistent database.
+
+Create and connect all necessary tables, relationships, indexes, migrations, and access policies for:
+
+- Users.
+- Administrators.
+- Membership plans.
+- Membership subscriptions.
+- Digital membership cards.
+- Payments.
+- Bitcoin transactions.
+- Credit-card transactions.
+- Gift-card redemptions.
+- Meeting reservations.
+- Notifications.
+- Audit logs.
+- Website configuration.
+
+No fake database or temporary hardcoded records.
+
+10. DESIGN REQUIREMENTS
+
+Produce a premium, cinematic, professional entertainment-club website.
+
+Design palette:
+
+- Deep black.
+- Charcoal.
+- Metallic gold.
+- Platinum silver.
+- Clean white.
+
+Requirements:
+
+- Mobile-first design.
+- Smooth navigation.
+- Professional typography.
+- Premium membership cards.
+- Clear membership prices.
+- Elegant membership comparison.
+- Simple checkout.
+- Accessible interface.
+- Fast loading.
+- Desktop and mobile compatibility.
+
+11. SECURITY
+
+Implement production-grade security:
+
+- HTTPS.
+- Secure authentication.
+- Role-based access control.
+- Database access restrictions.
+- Input validation.
+- CSRF protection.
+- XSS prevention.
+- SQL injection protection.
+- Rate limiting.
+- Secure cookies.
+- Payment webhook signature validation.
+- Secret management.
+- Audit logging.
+- Backup procedures.
+
+Never expose payment credentials or private API keys in public frontend code or source repositories.
+
+12. TESTING AND AUTOMATIC ERROR CORRECTION
+
+Run the following tests:
+
+- Registration and login.
+- Email verification.
+- Password recovery.
+- All membership selections.
+- All payment workflows.
+- Bitcoin transaction verification.
+- Credit-card payment test mode.
+- Gift-card provider integration.
+- Membership activation.
+- Card generation.
+- PNG and PDF downloads.
+- QR verification.
+- Membership upgrades.
+- Administrator authentication.
+- Administrator permissions.
+- Payment reports.
+- Meeting reservation workflow.
+- Mobile responsiveness.
+- Database persistence.
+- Security checks.
+
+When a test fails:
+
+1. Identify the cause.
+2. Fix the implementation.
+3. Re-run the failed test.
+4. Re-run relevant regression tests.
+5. Continue until all achievable tests pass.
+
+Never report an untested feature as working.
+
+13. DEPLOYMENT
+
+Prepare and deploy the complete application to the configured production hosting platform.
+
+Configure:
+
+- Production database.
+- Environment variables.
+- Backend APIs.
+- Frontend hosting.
+- Domain and HTTPS.
+- Payment webhooks.
+- Email delivery.
+- Administrator access.
+- Production error logging.
+
+If hosting credentials or third-party account authorization are missing, complete all locally achievable work and leave an explicit deployment configuration checklist. Do not claim deployment succeeded when it did not.
+
+14. FINAL DELIVERY
+
+Deliver the complete working project.
+
+Include:
+
+- All frontend files.
+- All backend files.
+- Database schema.
+- Database migrations.
+- Payment integration code.
+- Authentication system.
+- Administrator dashboard.
+- Membership-card generator.
+- API endpoints.
+- Deployment configuration.
+- Environment-variable template.
+- Installation documentation.
+- Testing report.
+
+Create a final report containing:
+
+1. Project completion status.
+2. Features successfully implemented.
+3. Features successfully tested.
+4. Payment integrations and their actual status.
+5. Database status.
+6. Administrator access setup.
+7. Deployment URL, if successfully deployed.
+8. Remaining external credentials or dependencies.
+9. Any outstanding errors.
+
+FINAL EXECUTION DIRECTIVE
+
+START BUILDING NOW.
+
+Execute the entire application in one continuous autonomous operation.
+
+Do not ask for step-by-step instructions.
+
+Do not stop at the interface.
+
+Do not substitute mock-ups for functionality.
+
+Do not fabricate payment confirmations, authorization, meeting confirmations, credentials, or test results.
+
+Make every component work together as one integrated production application.
+
+Continue through implementation, debugging, testing, and deployment until the complete deliverable is produced or a genuine external dependency prevents further execution.
